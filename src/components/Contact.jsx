@@ -26,10 +26,10 @@ const Contact = () => {
     setSubmitStatus('');
 
     try {
-      // EmailJS configuration
-      const serviceId = 'service_your_service_id'; // Replace with your EmailJS service ID
-      const templateId = 'template_your_template_id'; // Replace with your EmailJS template ID
-      const publicKey = 'your_public_key'; // Replace with your EmailJS public key
+      
+      const serviceId = 'service_c3uo8ic'; 
+      const templateId = 'template_68umx58'; 
+      const publicKey = 'Hji5HR9jmoMczNR-6'; 
 
       const templateParams = {
         from_name: formData.name,
@@ -105,7 +105,7 @@ const Contact = () => {
           </div>
 
           <div className="grid lg:grid-cols-2 gap-12">
-            {/* Contact Information */}
+            
             <div>
               <h3 className="text-2xl font-bold text-gray-900 mb-8">Contact Information</h3>
               
@@ -156,7 +156,7 @@ const Contact = () => {
               </div>
             </div>
 
-            {/* Contact Form */}
+            
             <div>
               <form onSubmit={handleSubmit} className="bg-white p-8 rounded-xl shadow-lg">
                 <h3 className="text-2xl font-bold text-gray-900 mb-6">Send a Message</h3>

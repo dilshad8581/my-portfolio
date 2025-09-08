@@ -15,18 +15,20 @@ const Achievements = () => {
       description: "Successfully built and deployed a comprehensive travel booking platform using MERN stack with complete functionality.",
       category: "Development"
     },
-    {
-      icon: <GitBranch className="text-purple-600" size={24} />,
-      title: "Open Source Contributions",
-      description: "Actively contributed to open-source projects on GitHub, focusing on bug fixes and feature implementations.",
-      category: "Open Source"
-    },
+    // {
+    //   icon: <GitBranch className="text-purple-600" size={24} />,
+    //   title: "Open Source Contributions",
+    //   description: "Actively contributed to open-source projects on GitHub, focusing on bug fixes and feature implementations.",
+    //   category: "Open Source"
+    // },
     {
       icon: <BookOpen className="text-green-600" size={24} />,
-      title: "Python for Everybody Specialization",
-      description: "Completed comprehensive Python specialization course on Coursera, strengthening programming fundamentals.",
+      title: "Fundamentals of Object Oriented Programming ",
+      description: "Achieved Elite NPTEL Certification in Fundamentals of Object Oriented Programming from IIT Roorkee with 95% score, ranking in the top 1",
       category: "Certification"
     },
+      
+       
     {
       icon: <Award className="text-orange-600" size={24} />,
       title: "Personal Portfolio Website",

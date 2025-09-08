@@ -20,18 +20,18 @@ const Projects = () => {
       year: "2025"
     },
     {
-      title: "Synchronized Desktop Calendar",
-      description: "A desktop application featuring globally shared and synchronized calendars that enable users to schedule meetings with other users seamlessly.",
-      image: "https://images.pexels.com/photos/7876050/pexels-photo-7876050.jpeg",
-      tech: ["C#", ".NET", "SQL", "XML"],
-      features: [
-        "Globally shared calendar system",
-        "Real-time synchronization",
-        "Meeting scheduling with multiple users",
+      title: "Simple Simon Game",
+      description: "A web-based interactive memory game that challenges users to repeat increasingly complex sequences of colors , providing a fun way to test and improve memory skills.",
+      image: "https://media.licdn.com/dms/image/v2/D5622AQHGxDslFoBCNQ/feedshare-shrink_800/feedshare-shrink_800/0/1720949970118?e=2147483647&v=beta&t=6fPSEnHvLDL0RqjCyhnvc29Kj-v5hvsEUW2c3RU5yhU",
+      tech: ["HTML", "CSS", "JavaScript"],
+      features: [ 
+       "Multi-level sequence memory gameplay",
+        "Dynamic color and sound feedback",
+        "Responsive and interactive user interface",
         "Desktop application interface",
-        "Data persistence with SQL"
+        "Score tracking for performance monitoring"
       ],
-      github: "https://github.com/dilshad8581/calendar-app",
+      live: "https://simongame-alpha.vercel.app/",
       year: "2025"
     }
     
@@ -42,7 +42,7 @@ const Projects = () => {
       <div className="container mx-auto px-6">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Featured Projects</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4"> Projects</h2>
             <p className="text-lg text-gray-600">Some of my notable work and contributions</p>
           </div>
 
