@@ -88,7 +88,7 @@ const Contact = () => {
     {
       icon: <Globe size={24} />,
       platform: "Website",
-      link: "#",
+      link: "https://my-portfolio-three-lake-21.vercel.app/",
       color: "hover:bg-teal-600"
     }
   ];

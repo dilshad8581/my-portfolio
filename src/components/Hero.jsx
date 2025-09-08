@@ -37,7 +37,7 @@ const Hero = () => {
             <div className="space-y-4 animate-fade-in-delay-4">
               <div className="flex items-center space-x-3">
                 <Globe className="text-blue-300" size={20} />
-                <a href="#" className="hover:text-blue-300 transition-colors">
+                <a href="https://my-portfolio-three-lake-21.vercel.app/" className="hover:text-blue-300 transition-colors">
                   yourwebsite.com
                 </a>
               </div>
