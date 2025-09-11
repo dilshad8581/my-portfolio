@@ -1,13 +1,13 @@
 import React from 'react';
 import { ExternalLink, Github, Calendar, Users, Database, Globe } from 'lucide-react';
-
+import { assets } from '../assets/assets';
 const Projects = () => {
   const projects = [
     {
       title: "Travel Booking Website (Wanderlust)",
       description: "A comprehensive travel booking platform that allows users to explore destinations and book hotels online. Features user authentication, CRUD operations, and responsive design.",
       image: "https://images.pexels.com/photos/1174732/pexels-photo-1174732.jpeg",
-      tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB", "Bootstrap"],
+      tech: ["HTML","CSS","Javascript","Node.js ","Express.js", " MongoDB" ," Passport.js"," EJS", "Leaflet.js "," Cloudinary", "Joi" , " Multer"],
       features: [
         "User authentication system (registration and login)",
         "Hotel listing management for authenticated users",
@@ -16,7 +16,7 @@ const Projects = () => {
         "Secure user data management"
       ],
       github: "https://github.com/dilshad8581/wanderlust",
-      live: "https://wanderlust-3-3g34.onrender.com/listings",
+      live: "https://voyage-ashy.vercel.app/listings",
       year: "2025"
     },
     {
@@ -31,7 +31,42 @@ const Projects = () => {
         "Desktop application interface",
         "Score tracking for performance monitoring"
       ],
+      github:"https://github.com/dilshad8581/Simon-Game",
       live: "https://simongame-alpha.vercel.app/",
+      year: "2025"
+    },
+    {
+      title: "MyGemini",
+      image: assets.gemini,
+
+      description: " Gemini Clone  AI Chat Web App A sleek full-stack app that lets users chat with an AI, save conversations, and enjoy a responsive design.      Built with React, Node.js, and MongoDB, integrating powerful AI APIs for intelligent responses.",
+      tech: ["HTML", "CSS", "JavaScript" , "Vite + React"],
+      features: [ 
+       "New Chat Start fresh AI-powered conversations instantly",
+        "Recent Chat History  View and continue past chats",
+        "Responsive and interactive user interface",
+        "Connects with Google Gemini or OpenAI API for smart responses",
+        "Clean UI/UX Minimal, user-friendly interface for seamless interaction"
+      ],
+      github: "https://github.com/dilshad8581/my_gemini",
+      live: "https://mygemini-henna.vercel.app/",
+      year: "2025"
+    },
+    {
+      title: "MyGemini",
+      image: assets.snake,
+       description:"Snake Game, A classic game built with Python and Tkinter where the player controls a snake to collect food and grow longer. It demonstrates key concepts like game loops, event handling, collision detection, and object-oriented programming.",
+      tech: ["python" , "Tkinter"],
+      features: [ 
+        "Arrow key controls for snake movement",
+        "Random food generation",
+        "Growing snake body on food collection",
+        "Real-time score display",
+        "Game over detection (self-collision & wall collision)",
+        "Restart game using spacebar after game over"
+
+      ],
+      github: "https://github.com/dilshad8581/SnakeGame",
       year: "2025"
     }
     
